@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Safety Awareness Website | Food Hygiene</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside id="sidebar">
+      <div>
+        <header>
+          <p class="cursive-title">Food Safety Awareness Website</p>
+          <p style="margin:0; color:#fffdf2; font-size:13px;">Hygiene, Storage, Contamination &amp; Quiz</p>
+        </header>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a class="nav-link" href="index.html">1. Home Overview</a></li>
+            <li><a class="nav-link active" href="hygiene.html">2. Food Hygiene</a></li>
+            <li><a class="nav-link" href="storage.html">3. Storage Guidelines</a></li>
+            <li><a class="nav-link" href="contamination.html">4. Contamination &amp; XML</a></li>
+            <li><a class="nav-link" href="quiz.html">5. Safety Quiz</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div style="border:2px solid #b6ff00; padding:12px;">
+        <strong style="color:#b6ff00;">Golden Rule:</strong>
+        <p style="color:#fffdf2; font-size:13px; margin:6px 0 0;">Wash hands for 20 seconds with soap before prep.</p>
+      </div>
+    </aside>
+
+    <div id="mainArea">
+      <div id="topbar">
+        <h1>Food Hygiene: <span class="cursive-word">Clean Hands &amp; Boards</span></h1>
+      </div>
+
+      <main>
+        <div class="row">
+          <div class="card yellow">
+            <h2>Hygiene Self-Checklist</h2>
+            <label><input type="checkbox" class="hyg-check" onchange="countHygiene()"> Washed hands with soap (20 seconds)</label><br>
+            <label><input type="checkbox" class="hyg-check" onchange="countHygiene()"> Tied back hair &amp; covered skin cuts</label><br>
+            <label><input type="checkbox" class="hyg-check" onchange="countHygiene()"> Sanitized prep counter &amp; knives</label><br>
+            <label><input type="checkbox" class="hyg-check" onchange="countHygiene()"> Separated raw meat &amp; produce boards</label>
+            <div id="hygResult" class="result">Completed 0 of 4 habits.</div>
+          </div>
+
+          <div class="card lime">
+            <h2>5-Step Handwashing Sequence</h2>
+            <ol>
+              <li>Wet hands with clean running water.</li>
+              <li>Apply soap and lather palms and backs of hands.</li>
+              <li>Scrub between fingers and under fingernails for 20 seconds.</li>
+              <li>Rinse thoroughly under clean water.</li>
+              <li>Dry with a clean towel or air-dry.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="card table-wrap">
+          <table>
+            <caption>Color-Coded Cutting Boards</caption>
+            <thead>
+              <tr><th>Color</th><th>Food Type</th><th>Rule</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Red / Yellow</td><td>Raw Meat &amp; Poultry</td><td>Wash &amp; sanitize right away</td></tr>
+              <tr><td>Green</td><td>Fruits &amp; Vegetables</td><td>Keep away from raw meat</td></tr>
+              <tr><td>White</td><td>Dairy &amp; Bread</td><td>Keep clean &amp; allergen-free</td></tr>
+            </tbody>
+          </table>
+          <p style="margin-top:14px;">
+            <a class="btn" href="index.html">&larr; Prev: Home</a>
+            <a class="btn btn-dark" href="storage.html">Next: Storage Guidelines &rarr;</a>
+          </p>
+        </div>
+      </main>
+
+      <footer>
+        <span>Food Safety Awareness Website &bull; Page 2 of 5</span>
+        <span><a href="food-safety.xml">View food-safety.xml</a></span>
+      </footer>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

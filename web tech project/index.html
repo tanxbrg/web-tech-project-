@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Safety Awareness Website | Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside id="sidebar">
+      <div>
+        <header>
+          <p class="cursive-title">Food Safety Awareness Website</p>
+          <p style="margin:0; color:#fffdf2; font-size:13px;">Hygiene, Storage, Contamination &amp; Quiz</p>
+        </header>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a class="nav-link active" href="index.html">1. Home Overview</a></li>
+            <li><a class="nav-link" href="hygiene.html">2. Food Hygiene</a></li>
+            <li><a class="nav-link" href="storage.html">3. Storage Guidelines</a></li>
+            <li><a class="nav-link" href="contamination.html">4. Contamination &amp; XML</a></li>
+            <li><a class="nav-link" href="quiz.html">5. Safety Quiz</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div style="border:2px solid #b6ff00; padding:12px;">
+        <strong style="color:#b6ff00;">Golden Rule:</strong>
+        <p style="color:#fffdf2; font-size:13px; margin:6px 0 0;">Keep cold food &le; 4&deg;C, cook poultry to 74&deg;C, and wash hands for 20 seconds.</p>
+      </div>
+    </aside>
+
+    <div id="mainArea">
+      <div id="topbar">
+        <h1>Home Overview: <span class="cursive-word">Safe Plate</span></h1>
+      </div>
+
+      <main>
+        <div class="row">
+          <div class="card yellow">
+            <h2>WHO Five Keys to Safer Food</h2>
+            <ol>
+              <li><strong>Keep Clean:</strong> Wash hands for 20 seconds and sanitize counters.</li>
+              <li><strong>Separate Raw &amp; Cooked:</strong> Use separate cutting boards.</li>
+              <li><strong>Cook Thoroughly:</strong> Cook poultry to 74&deg;C and ground meat to 71&deg;C.</li>
+              <li><strong>Safe Temperatures:</strong> Avoid the 5&deg;C&ndash;60&deg;C Danger Zone.</li>
+              <li><strong>Safe Water &amp; Materials:</strong> Rinse fresh produce before prep.</li>
+            </ol>
+            <a class="btn btn-dark" href="hygiene.html">Next: Food Hygiene &rarr;</a>
+          </div>
+
+          <div class="card lime">
+            <h2>Temperature Zones Visual</h2>
+            <img
+              src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='120'><rect width='320' height='120' fill='%230d0d0d'/><rect x='10' y='15' width='90' height='90' fill='%23b6ff00'/><text x='20' y='52' font-family='Arial' font-size='14' font-weight='bold'>FRIDGE</text><text x='20' y='74' font-family='Arial' font-size='14'>0-4°C</text><rect x='115' y='15' width='90' height='90' fill='%23ff5500'/><text x='124' y='52' font-family='Arial' font-size='13' font-weight='bold'>DANGER</text><text x='124' y='74' font-family='Arial' font-size='13'>5-60°C</text><rect x='220' y='15' width='90' height='90' fill='%23ffd400'/><text x='234' y='52' font-family='Arial' font-size='14' font-weight='bold'>COOK</text><text x='234' y='74' font-family='Arial' font-size='14'>74°C+</text></svg>"
+              alt="Diagram showing Fridge 0 to 4C, Danger Zone 5 to 60C, and Cooking 74C plus"
+              style="border:2px solid #0d0d0d;"
+            >
+            <p>Explore all 5 pages or jump straight to the <a href="quiz.html">Safety Quiz</a>.</p>
+          </div>
+        </div>
+
+        <div class="card table-wrap">
+          <table>
+            <caption>Quick Kitchen Safety Reference</caption>
+            <thead>
+              <tr><th>Risky Habit</th><th>Hazard</th><th>Safe Practice</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Thawing chicken on counter</td><td>Bacteria grow in 5&deg;C&ndash;60&deg;C</td><td>Thaw on bottom fridge shelf</td></tr>
+              <tr><td>Using same board for meat &amp; salad</td><td>Cross-contamination</td><td>Wash &amp; use separate boards</td></tr>
+              <tr><td>Keeping cleaners near spices</td><td>Chemical contamination</td><td>Store chemicals below food</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+
+      <footer>
+        <span>Food Safety Awareness Website &bull; Page 1 of 5</span>
+        <span><a href="food-safety.xml">View food-safety.xml</a></span>
+      </footer>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

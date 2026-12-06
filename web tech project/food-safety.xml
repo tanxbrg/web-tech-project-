@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foodSafety [
+  <!ELEMENT foodSafety (hazard+, storage+)>
+  <!ELEMENT hazard (name, source, prevention)>
+  <!ATTLIST hazard id ID #REQUIRED type CDATA #REQUIRED>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT source (#PCDATA)>
+  <!ELEMENT prevention (#PCDATA)>
+  <!ELEMENT storage (#PCDATA)>
+  <!ATTLIST storage zone CDATA #REQUIRED temp CDATA #REQUIRED>
+]>
+<foodSafety>
+  <hazard id="H1" type="Biological">
+    <name>Salmonella</name>
+    <source>Raw poultry and eggs</source>
+    <prevention>Cook to 74°C and wash hands</prevention>
+  </hazard>
+  <hazard id="H2" type="Biological">
+    <name>E. coli</name>
+    <source>Undercooked meat and unwashed greens</source>
+    <prevention>Cook meat to 71°C and rinse vegetables</prevention>
+  </hazard>
+  <hazard id="H3" type="Chemical">
+    <name>Cleaner Residue</name>
+    <source>Sprays stored near food</source>
+    <prevention>Keep chemicals locked below food shelves</prevention>
+  </hazard>
+  <hazard id="H4" type="Physical">
+    <name>Broken Glass</name>
+    <source>Chipped glassware near prep area</source>
+    <prevention>Discard cracked bowls and use metal scoops</prevention>
+  </hazard>
+  <storage zone="Freezer" temp="-18°C">Raw meat keeps safely for 4 to 9 months.</storage>
+  <storage zone="Fridge" temp="4°C">Milk, eggs, and leftovers keep for 3 to 5 days.</storage>
+</foodSafety>

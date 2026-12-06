@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Safety Awareness Website | Safety Quiz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside id="sidebar">
+      <div>
+        <header>
+          <p class="cursive-title">Food Safety Awareness Website</p>
+          <p style="margin:0; color:#fffdf2; font-size:13px;">Hygiene, Storage, Contamination &amp; Quiz</p>
+        </header>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a class="nav-link" href="index.html">1. Home Overview</a></li>
+            <li><a class="nav-link" href="hygiene.html">2. Food Hygiene</a></li>
+            <li><a class="nav-link" href="storage.html">3. Storage Guidelines</a></li>
+            <li><a class="nav-link" href="contamination.html">4. Contamination &amp; XML</a></li>
+            <li><a class="nav-link active" href="quiz.html">5. Safety Quiz</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div style="border:2px solid #b6ff00; padding:12px;">
+        <strong style="color:#b6ff00;">Golden Rule:</strong>
+        <p style="color:#fffdf2; font-size:13px; margin:6px 0 0;">Cook poultry to 74&deg;C and test your knowledge below.</p>
+      </div>
+    </aside>
+
+    <div id="mainArea">
+      <div id="topbar">
+        <h1>Safety Quiz: <span class="cursive-word">Test Yourself</span></h1>
+      </div>
+
+      <main>
+        <div class="card yellow">
+          <h2>Food Safety Quiz (4 Questions)</h2>
+          <form onsubmit="gradeQuiz(event)">
+            <p><strong>1. Minimum handwashing time with soap?</strong><br>
+              <label><input type="radio" name="q1" value="5"> 5 seconds</label><br>
+              <label><input type="radio" name="q1" value="20"> 20 seconds</label>
+            </p>
+            <p><strong>2. Temperature Danger Zone range?</strong><br>
+              <label><input type="radio" name="q2" value="0-4"> 0&deg;C to 4&deg;C</label><br>
+              <label><input type="radio" name="q2" value="5-60"> 5&deg;C to 60&deg;C</label>
+            </p>
+            <p><strong>3. Safest fridge shelf for raw chicken?</strong><br>
+              <label><input type="radio" name="q3" value="top"> Top shelf</label><br>
+              <label><input type="radio" name="q3" value="bottom"> Bottom shelf</label>
+            </p>
+            <p><strong>4. Safe cooking temperature for poultry?</strong><br>
+              <label><input type="radio" name="q4" value="50"> 50&deg;C</label><br>
+              <label><input type="radio" name="q4" value="74"> 74&deg;C</label>
+            </p>
+            <button type="submit" class="btn btn-dark">Check Score</button>
+          </form>
+          <div id="quizResult"></div>
+        </div>
+
+        <p style="margin-top:14px;">
+          <a class="btn" href="contamination.html">&larr; Prev: Contamination</a>
+          <a class="btn btn-dark" href="index.html">Back to Home &rarr;</a>
+        </p>
+      </main>
+
+      <footer>
+        <span>Food Safety Awareness Website &bull; Page 5 of 5</span>
+        <span><a href="food-safety.xml">View food-safety.xml</a></span>
+      </footer>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

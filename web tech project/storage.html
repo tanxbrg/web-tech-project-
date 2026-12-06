@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Safety Awareness Website | Storage Guidelines</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside id="sidebar">
+      <div>
+        <header>
+          <p class="cursive-title">Food Safety Awareness Website</p>
+          <p style="margin:0; color:#fffdf2; font-size:13px;">Hygiene, Storage, Contamination &amp; Quiz</p>
+        </header>
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a class="nav-link" href="index.html">1. Home Overview</a></li>
+            <li><a class="nav-link" href="hygiene.html">2. Food Hygiene</a></li>
+            <li><a class="nav-link active" href="storage.html">3. Storage Guidelines</a></li>
+            <li><a class="nav-link" href="contamination.html">4. Contamination &amp; XML</a></li>
+            <li><a class="nav-link" href="quiz.html">5. Safety Quiz</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div style="border:2px solid #b6ff00; padding:12px;">
+        <strong style="color:#b6ff00;">Golden Rule:</strong>
+        <p style="color:#fffdf2; font-size:13px; margin:6px 0 0;">Keep cold food &le; 4&deg;C and refrigerate leftovers within 2 hours.</p>
+      </div>
+    </aside>
+
+    <div id="mainArea">
+      <div id="topbar">
+        <h1>Storage Guidelines: <span class="cursive-word">Danger Zone Control</span></h1>
+      </div>
+
+      <main>
+        <div class="row">
+          <div class="card orange">
+            <h2>Temperature Danger Zone Checker</h2>
+            <label for="tempSlider"><strong>Selected Temperature:</strong> <span id="tempLabel">4&deg;C</span></label>
+            <input type="range" id="tempSlider" min="-25" max="100" value="4" oninput="checkTemp()">
+            <div id="tempResult" class="result"></div>
+          </div>
+
+          <div class="card lime">
+            <h2>Refrigerator Shelf Order</h2>
+            <ul>
+              <li><strong>Top Shelf:</strong> Ready-to-eat foods &amp; leftovers</li>
+              <li><strong>Middle Shelf:</strong> Milk, yogurt &amp; eggs</li>
+              <li><strong>Bottom Shelf:</strong> Raw meat &amp; poultry in sealed tray</li>
+              <li><strong>Crisper Drawer:</strong> Fresh fruits &amp; vegetables</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card table-wrap">
+          <table>
+            <caption>Safe Storage Times</caption>
+            <thead>
+              <tr><th>Food Item</th><th>Fridge (0&ndash;4&deg;C)</th><th>Freezer (-18&deg;C)</th><th>Storage Tip</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Raw Chicken / Meat</td><td>1&ndash;2 days</td><td>4&ndash;9 months</td><td>Store on bottom shelf</td></tr>
+              <tr><td>Fresh Milk &amp; Soft Cheese</td><td>5&ndash;7 days</td><td>Not recommended</td><td>Keep on interior middle shelf</td></tr>
+              <tr><td>Shell Eggs</td><td>3&ndash;5 weeks</td><td>1 year (beaten)</td><td>Keep in original carton</td></tr>
+              <tr><td>Cooked Leftovers</td><td>3&ndash;4 days</td><td>2&ndash;3 months</td><td>Chill within 2 hours; reheat to 74&deg;C</td></tr>
+            </tbody>
+          </table>
+          <p style="margin-top:14px;">
+            <a class="btn" href="hygiene.html">&larr; Prev: Hygiene</a>
+            <a class="btn btn-dark" href="contamination.html">Next: Contamination &amp; XML &rarr;</a>
+          </p>
+        </div>
+      </main>
+
+      <footer>
+        <span>Food Safety Awareness Website &bull; Page 3 of 5</span>
+        <span><a href="food-safety.xml">View food-safety.xml</a></span>
+      </footer>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
